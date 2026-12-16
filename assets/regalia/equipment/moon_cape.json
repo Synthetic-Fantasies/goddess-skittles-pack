@@ -1,0 +1,10 @@
+{
+ "layers": {
+  "wings": [
+   {
+    "texture": "regalia:moon_cape",
+    "use_player_texture": false
+   }
+  ]
+ }
+}
