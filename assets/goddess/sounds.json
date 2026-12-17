@@ -1,0 +1,10 @@
+{
+ "moonrise": {
+  "sounds": [
+   {
+    "name": "goddess:moonrise",
+    "stream": true
+   }
+  ]
+ }
+}
