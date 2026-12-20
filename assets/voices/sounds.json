@@ -1681,5 +1681,797 @@
     "attenuation_distance": 48
    }
   ]
+ },
+ "bloodhowl.wake.0": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.wake.1": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.taunt.0": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.taunt.1": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.taunt.2": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.enrage.0": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.kill.0": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.kill.1": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.fall.0": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.fall.1": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "bloodhowl.leave.0": {
+  "subtitle": "subtitles.voices.bloodhowl",
+  "sounds": [
+   {
+    "name": "voices:bloodhowl/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.wake.0": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.wake.1": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.taunt.0": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.taunt.1": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.taunt.2": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.enrage.0": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.kill.0": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.kill.1": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.fall.0": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.fall.1": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "wyrm.leave.0": {
+  "subtitle": "subtitles.voices.wyrm",
+  "sounds": [
+   {
+    "name": "voices:wyrm/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.wake.0": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.wake.1": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.taunt.0": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.taunt.1": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.taunt.2": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.enrage.0": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.kill.0": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.kill.1": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.fall.0": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.fall.1": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "changeling.leave.0": {
+  "subtitle": "subtitles.voices.changeling",
+  "sounds": [
+   {
+    "name": "voices:changeling/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.wake.0": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.wake.1": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.taunt.0": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.taunt.1": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.taunt.2": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.enrage.0": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.kill.0": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.kill.1": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.fall.0": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.fall.1": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "pilot.leave.0": {
+  "subtitle": "subtitles.voices.pilot",
+  "sounds": [
+   {
+    "name": "voices:pilot/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.wake.0": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.wake.1": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.taunt.0": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.taunt.1": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.taunt.2": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.enrage.0": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.kill.0": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.kill.1": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.fall.0": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.fall.1": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "kraken.leave.0": {
+  "subtitle": "subtitles.voices.kraken",
+  "sounds": [
+   {
+    "name": "voices:kraken/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.wake.0": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.wake.1": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.taunt.0": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.taunt.1": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.taunt.2": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.enrage.0": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.kill.0": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.kill.1": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.fall.0": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.fall.1": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "unseen.leave.0": {
+  "subtitle": "subtitles.voices.unseen",
+  "sounds": [
+   {
+    "name": "voices:unseen/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.wake.0": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.wake.1": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.taunt.0": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.taunt.1": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.taunt.2": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.enrage.0": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.kill.0": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.kill.1": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.fall.0": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.fall.1": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "rime.leave.0": {
+  "subtitle": "subtitles.voices.rime",
+  "sounds": [
+   {
+    "name": "voices:rime/leave0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.wake.0": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/wake0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.wake.1": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/wake1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.taunt.0": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/taunt0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.taunt.1": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/taunt1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.taunt.2": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/taunt2",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.enrage.0": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/enrage0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.kill.0": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/kill0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.kill.1": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/kill1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.fall.0": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/fall0",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.fall.1": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/fall1",
+    "attenuation_distance": 48
+   }
+  ]
+ },
+ "overmind.leave.0": {
+  "subtitle": "subtitles.voices.overmind",
+  "sounds": [
+   {
+    "name": "voices:overmind/leave0",
+    "attenuation_distance": 48
+   }
+  ]
  }
 }
