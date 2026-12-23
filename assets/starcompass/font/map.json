@@ -1,0 +1,286 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue010": 9,
+    "\ue011": -1,
+    "\ue012": -2,
+    "\ue013": -4,
+    "\ue014": -8,
+    "\ue015": -16,
+    "\ue016": -32,
+    "\ue017": -64,
+    "\ue018": -128,
+    "\ue019": -256,
+    "\ue01a": -512,
+    "\ue01b": -1024,
+    "\ue01c": -2048,
+    "\ue01d": -4096,
+    "\ue01e": -8192,
+    "\ue01f": -16384,
+    "\ue020": -32768,
+    "\ue030": 1,
+    "\ue031": 2,
+    "\ue032": 4,
+    "\ue033": 8,
+    "\ue034": 16,
+    "\ue035": 32,
+    "\ue036": 64,
+    "\ue037": 128
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/pixel.png",
+   "ascent": -8185,
+   "height": 2048,
+   "chars": [
+    "\ue001"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/pixel.png",
+   "ascent": -16377,
+   "height": 2048,
+   "chars": [
+    "\ue002"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/pixel.png",
+   "ascent": -24569,
+   "height": 2048,
+   "chars": [
+    "\ue003"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/pixel.png",
+   "ascent": -32761,
+   "height": 2048,
+   "chars": [
+    "\ue004"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/pixel.png",
+   "ascent": -40953,
+   "height": 2048,
+   "chars": [
+    "\ue005"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/pixel.png",
+   "ascent": -49145,
+   "height": 2048,
+   "chars": [
+    "\ue006"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/neon_round.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/neon_square.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/rosa_round.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/rosa_square.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_0.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_1.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue105"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_2.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_3.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_4.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_5.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue109"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_6.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue10a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_round_7.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue10b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_0.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue10c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_1.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue10d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_2.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue10e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_3.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue10f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_4.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue110"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_5.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue111"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_6.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue112"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/luna_square_7.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue113"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/astro_round.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue114"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/astro_square.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue115"
+   ]
+  }
+ ]
+}

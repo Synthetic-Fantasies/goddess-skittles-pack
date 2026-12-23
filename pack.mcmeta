@@ -14,5 +14,14 @@
     ],
     "min_format": 88,
     "max_format": 110
+  },
+  "overlays": {
+    "entries": [
+      {
+        "min_format": 104,
+        "max_format": 110,
+        "directory": "minimap_26_4"
+      }
+    ]
   }
 }
