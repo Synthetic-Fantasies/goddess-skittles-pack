@@ -1,0 +1,13 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "regalia:font/signs.png",
+   "ascent": 8,
+   "height": 9,
+   "chars": [
+    "\u265b\u263d\ud83d\ude04\ud83d\ude02\ud83d\ude0d\ud83d\ude09\ud83d\ude0e\ud83d\ude22\ud83d\ude21\ud83d\ude31\ud83d\ude34\ud83d\udc80\ud83d\udc4d\ud83d\udc4e\ud83d\udc9c\ud83d\udc51\ud83c\udf19\u2600"
+   ]
+  }
+ ]
+}
