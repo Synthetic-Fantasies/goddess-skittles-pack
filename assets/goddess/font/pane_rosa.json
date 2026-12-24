@@ -1,0 +1,1197 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue010": -1,
+    "\ue011": -2,
+    "\ue012": -4,
+    "\ue013": -8,
+    "\ue014": -16,
+    "\ue015": -32,
+    "\ue016": -64,
+    "\ue017": -128,
+    "\ue018": -256,
+    "\ue020": 1,
+    "\ue021": 2,
+    "\ue022": 4,
+    "\ue023": 8,
+    "\ue024": 16,
+    "\ue025": 32,
+    "\ue026": 64,
+    "\ue027": 128,
+    "\ue028": 256
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/panel0.png",
+   "ascent": 31,
+   "height": 126,
+   "chars": [
+    "\ue000"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/panel1.png",
+   "ascent": 31,
+   "height": 126,
+   "chars": [
+    "\ue001"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/panel2.png",
+   "ascent": -93,
+   "height": 126,
+   "chars": [
+    "\ue002"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/panel3.png",
+   "ascent": -93,
+   "height": 126,
+   "chars": [
+    "\ue003"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/slot.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/slot.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/slot.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/slot.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/slot.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/slot.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue105"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/half.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/half.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/half.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/half.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue109"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/half.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue10a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/half.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue10b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/press.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue10c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/press.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue10d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/press.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue10e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/press.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue10f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/press.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue110"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/press.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue111"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue112"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue113"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue114"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue115"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue116"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue117"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab_on.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue118"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab_on.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue119"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab_on.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue11a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab_on.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue11b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab_on.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue11c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/tab_on.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue11d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/off.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue11e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/off.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue11f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/off.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue120"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/off.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue121"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/off.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue122"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/off.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue123"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/on.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue124"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/on.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue125"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/on.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue126"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/on.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue127"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/on.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue128"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/on.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue129"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/cancel.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue12a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/cancel.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue12b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/cancel.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue12c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/cancel.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue12d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/cancel.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue12e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/cancel.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue12f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/ok.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue130"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/ok.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue131"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/ok.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue132"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/ok.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue133"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/ok.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue134"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/ok.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue135"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/skin.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue136"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/skin.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue137"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/skin.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue138"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/skin.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue139"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/skin.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue13a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/skin.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue13b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level0.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue13c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level0.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue13d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level0.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue13e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level0.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue13f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level0.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue140"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level0.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue141"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level1.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue142"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level1.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue143"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level1.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue144"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level1.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue145"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level1.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue146"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level1.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue147"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level2.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue148"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level2.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue149"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level2.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue14a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level2.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue14b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level2.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue14c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level2.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue14d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level3.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue14e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level3.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue14f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level3.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue150"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level3.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue151"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level3.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue152"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level3.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue153"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level4.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue154"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level4.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue155"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level4.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue156"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level4.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue157"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level4.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue158"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level4.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue159"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level5.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue15a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level5.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue15b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level5.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue15c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level5.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue15d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level5.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue15e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level5.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue15f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level6.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue160"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level6.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue161"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level6.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue162"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level6.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue163"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level6.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue164"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level6.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue165"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level7.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue166"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level7.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue167"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level7.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue168"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level7.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue169"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level7.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue16a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level7.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue16b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level8.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue16c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level8.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue16d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level8.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue16e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level8.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue16f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level8.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue170"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level8.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue171"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level9.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue172"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level9.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue173"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level9.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue174"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level9.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue175"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level9.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue176"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level9.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue177"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level10.png",
+   "ascent": -4,
+   "height": 18,
+   "chars": [
+    "\ue178"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level10.png",
+   "ascent": -22,
+   "height": 18,
+   "chars": [
+    "\ue179"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level10.png",
+   "ascent": -40,
+   "height": 18,
+   "chars": [
+    "\ue17a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level10.png",
+   "ascent": -58,
+   "height": 18,
+   "chars": [
+    "\ue17b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level10.png",
+   "ascent": -76,
+   "height": 18,
+   "chars": [
+    "\ue17c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "goddess:font/pane/rosa/level10.png",
+   "ascent": -94,
+   "height": 18,
+   "chars": [
+    "\ue17d"
+   ]
+  }
+ ]
+}

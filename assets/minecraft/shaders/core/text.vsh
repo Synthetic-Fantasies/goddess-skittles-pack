@@ -82,4 +82,7 @@ void main() {
         // a skin: drawn smoothed, white, by text.fsh
         if (int(floor(Position.y / 8192.0)) == 13) vertexColor = vec4(1.0, 1.0, 1.0, -1.0);
     }
+    // a settings pane's picture (mcgen/panes.py), known by the colour it is written in: left where it lies, drawn as a
+    // skin is
+    else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 196)) vertexColor = vec4(1.0, 1.0, 1.0, -1.0);
 }
