@@ -281,6 +281,24 @@
    "chars": [
     "\ue115"
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/vanilla_round.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue116"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "starcompass:font/skin/vanilla_square.png",
+   "ascent": -106489,
+   "height": 2048,
+   "chars": [
+    "\ue117"
+   ]
   }
  ]
 }
