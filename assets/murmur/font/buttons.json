@@ -1,0 +1,19 @@
+{
+ "providers": [
+  {
+   "type": "bitmap",
+   "file": "murmur:font/buttons.png",
+   "ascent": 9,
+   "height": 11,
+   "chars": [
+    "ABCDabcd"
+   ]
+  },
+  {
+   "type": "space",
+   "advances": {
+    " ": 3
+   }
+  }
+ ]
+}
