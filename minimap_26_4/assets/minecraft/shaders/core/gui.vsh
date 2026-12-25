@@ -18,7 +18,7 @@ void main() {
     gl_Position = ProjMat * ModelViewMat * vec4(Position, 1.0);
     vertexColor = Color;
     at = Position.xy;
-    screen = abs(vec2(2.0 / ProjMat[0][0], 2.0 / ProjMat[1][1]));
+    screen = ceil(abs(vec2(2.0 / ProjMat[0][0], 2.0 / ProjMat[1][1])) - 0.01);
     bool box = (same(at.x, 2.0) || same(at.x, screen.x - 2.0)) && (same(at.y, screen.y - 14.0) || same(at.y, screen.y - 2.0));
     corner = vec4(same(at.x, 0.0) ? 0.0 : 1.0, at.x > screen.x - 0.01 || at.y > screen.y - 0.01 ? 1.0 : 0.0, box ? 1.0 : 0.0, 0.0);
 }

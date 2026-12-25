@@ -85,4 +85,15 @@ void main() {
     // a settings pane's picture (mcgen/panes.py), known by the colour it is written in: left where it lies, drawn as a
     // skin is
     else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 196)) vertexColor = vec4(1.0, 1.0, 1.0, -1.0);
+    // the head of the chat window (mcgen/chatbuttons.py): the boxes that take the clicks are drawn nowhere, the pictures
+    // where the window's last line puts them, and nowhere while they stand whole lines over it
+    else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 198)) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+    else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 197)) {
+        vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
+        float over = ceil(abs(2.0 / ProjMat[1][1]) - 0.01) - 40.0 - Position.y;
+        float rest = mod(over + 0.5, 9.0) - 0.5;
+        if (abs(rest - 7.0) < 0.1) over -= 196.0;
+        else if (abs(rest) > 0.1) over = 0.0;               // a chat of another scale: its lines are not known here
+        if (over > 4.5) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+    }
 }
