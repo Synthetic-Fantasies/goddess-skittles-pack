@@ -11,6 +11,7 @@ layout(location = 3) in vec2 screen;
 layout(location = 0) out vec4 fragColor;
 
 const vec3 TOP = vec3(0.1137, 0.0588, 0.2275), BOTTOM = vec3(0.0510, 0.0235, 0.1255), EDGE_TOP = vec3(0.3451, 0.7451, 1.0000), EDGE_BOTTOM = vec3(1.0000, 0.1843, 0.6588), LINE = vec3(0.7804, 0.4902, 1.0000);
+const float WIDE = 328.0;              // the window at the game's own setting
 
 bool is(vec3 a, vec3 b) { return all(lessThan(abs(a - b), vec3(0.002))); }
 
@@ -26,33 +27,52 @@ void border(inout vec4 c, float x, float y, vec3 edge) {
     lay(c, vec3(1.0, 0.70, 0.88), ink(max(fifth - 0.5, x - 3.6)));
 }
 
+// The window at a pixel, for a game whose text lies on grounds this opaque.
+vec4 window(float opaque, float wide) {
+    float down = clamp((at.y - (screen.y - 220.0)) / 180.0, 0.0, 1.0), across = at.x / wide;
+    vec3 edge = mix(EDGE_TOP, EDGE_BOTTOM, down);
+    float glow = 1.0 - smoothstep(2.0, 16.0, at.x);
+    float a = min(1.0, opaque * 1.56) * (1.0 - 0.5 * smoothstep(0.5, 1.0, across));
+    float seen = min(1.0, opaque * 1.9), top = at.y - (screen.y - 220.0), foot = screen.y - 40.0 - at.y;
+    vec3 ground = mix(mix(TOP, BOTTOM, down), edge, 0.22 * glow);
+    vec4 drawn = vec4(ground, 0.0);
+    lay(drawn, LINE, ink(foot - 1.0) * (1.0 - smoothstep(0.3, 1.0, across)));
+    lay(drawn, LINE, ink(wide - at.x - 1.0) * (1.0 - smoothstep(20.0, 85.0, top)));
+    lay(drawn, LINE, ink(top - 1.0));
+    if (at.x < 5.0) {
+        border(drawn, at.x, top, edge);
+    }
+    return vec4(mix(ground, drawn.rgb, drawn.a), mix(a, seen, drawn.a));
+}
+
+// How much of it the shut window's lines draw: all at the foot, nothing from its top up, nor at its right side.
+float shut(float wide) {
+    return (1.0 - smoothstep(0.35, 1.0, (screen.y - 40.0 - at.y) / 90.0)) * (1.0 - smoothstep(0.5, 1.0, at.x / wide));
+}
+
 void main() {
     vec4 color = vertexColor;
     if (color.a == 0.0) {
         discard;
     }
     bool black = is(color.rgb, vec3(0.0));
-    float down = clamp((at.y - (screen.y - 220.0)) / 180.0, 0.0, 1.0);
-    vec3 edge = mix(EDGE_TOP, EDGE_BOTTOM, down);
     if (corner.x < 0.9999 && corner.y < 0.00001 && at.y < screen.y - 39.5) {
         float wide = at.x / max(corner.x, 0.00001);
         if (black && wide > 30.0) {
-            float fade = smoothstep(0.5, 1.0, corner.x);
-            float glow = 1.0 - smoothstep(2.0, 16.0, at.x);
-            float a = min(1.0, color.a * 1.56) * (1.0 - 0.5 * fade);
-            float seen = min(1.0, color.a * 1.9), top = at.y - (screen.y - 220.0), foot = screen.y - 40.0 - at.y;
-            color = vec4(mix(mix(TOP, BOTTOM, down), edge, 0.22 * glow), a);
-            vec4 drawn = vec4(color.rgb, 0.0);
-            lay(drawn, LINE, ink(foot - 1.0) * (1.0 - smoothstep(0.3, 1.0, corner.x)));
-            lay(drawn, LINE, ink(wide - at.x - 1.0) * (1.0 - smoothstep(20.0, 85.0, top)));
-            lay(drawn, LINE, ink(top - 1.0));
-            if (at.x < 5.0) {
-                border(drawn, at.x, top, edge);
+            color = window(color.a, wide);
+            color.a *= shut(wide);
+            if (color.a == 0.0) {
+                discard;
             }
-            color = vec4(mix(color.rgb, drawn.rgb, drawn.a), mix(color.a, seen, drawn.a));
         } else if (is(color.rgb, vec3(208.0 / 255.0)) && wide < 3.0) {
             discard;
         }
+    } else if (black && corner.z > 0.9999 && at.y < screen.y - 40.0) {
+        if (at.x > WIDE) {
+            discard;
+        }
+        color = window(color.a, WIDE);
+        color.a = 1.0 - (1.0 - color.a) / max(1.0 - color.a * shut(WIDE), 0.001);
     } else if (black && corner.z > 0.9999) {
         vec2 half_ = vec2(screen.x * 0.5 - 2.0, 6.0);
         vec2 off = abs(at - vec2(screen.x * 0.5, screen.y - 8.0)) - (half_ - 3.0);

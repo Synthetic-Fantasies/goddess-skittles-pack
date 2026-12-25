@@ -20,5 +20,10 @@ void main() {
     at = Position.xy;
     screen = ceil(abs(vec2(2.0 / ProjMat[0][0], 2.0 / ProjMat[1][1])) - 0.01);
     bool box = (same(at.x, 2.0) || same(at.x, screen.x - 2.0)) && (same(at.y, screen.y - 14.0) || same(at.y, screen.y - 2.0));
+    box = box && all(lessThan(Color.rgb, vec3(0.002)));
+    if (box) {                         // over the window too: its top corners to the window's top, its sides to the screen's
+        at = vec2(at.x < screen.x * 0.5 ? 0.0 : screen.x, at.y < screen.y - 8.0 ? screen.y - 220.0 : at.y);
+        gl_Position = ProjMat * ModelViewMat * vec4(at, Position.z, 1.0);
+    }
     corner = vec4(same(at.x, 0.0) ? 0.0 : 1.0, at.x > screen.x - 0.01 || at.y > screen.y - 0.01 ? 1.0 : 0.0, box ? 1.0 : 0.0, 0.0);
 }

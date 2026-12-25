@@ -86,7 +86,7 @@ void main() {
     // skin is
     else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 196)) vertexColor = vec4(1.0, 1.0, 1.0, -1.0);
     // the head of the chat window (mcgen/chatbuttons.py): the boxes that take the clicks are drawn nowhere, the pictures
-    // where the window's last line puts them, and nowhere while they stand whole lines over it
+    // on the window's top, from a line that only the open window has
     else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 198)) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
     else if (ProjMat[2][3] == 0.0 && ivec3(round(Color.rgb * 255.0)) == ivec3(254, 1, 197)) {
         vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
@@ -94,6 +94,8 @@ void main() {
         float rest = mod(over + 0.5, 9.0) - 0.5;
         if (abs(rest - 7.0) < 0.1) over -= 196.0;
         else if (abs(rest) > 0.1) over = 0.0;               // a chat of another scale: its lines are not known here
-        if (over > 4.5) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+        float line = floor(over / 9.0 + 0.5);
+        if (line < 10.0 || line > 19.5) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
+        else gl_Position = ProjMat * ModelViewMat * vec4(Position + vec3(0.0, line * 9.0, 0.0), 1.0);
     }
 }
