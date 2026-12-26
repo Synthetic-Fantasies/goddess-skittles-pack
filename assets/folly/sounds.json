@@ -1,0 +1,432 @@
+{
+ "goddess.lava_0": {
+  "sounds": [
+   "folly:goddess/lava_0"
+  ]
+ },
+ "goddess.lava_1": {
+  "sounds": [
+   "folly:goddess/lava_1"
+  ]
+ },
+ "goddess.lava_2": {
+  "sounds": [
+   "folly:goddess/lava_2"
+  ]
+ },
+ "goddess.lava_3": {
+  "sounds": [
+   "folly:goddess/lava_3"
+  ]
+ },
+ "goddess.lava_4": {
+  "sounds": [
+   "folly:goddess/lava_4"
+  ]
+ },
+ "goddess.fall_0": {
+  "sounds": [
+   "folly:goddess/fall_0"
+  ]
+ },
+ "goddess.fall_1": {
+  "sounds": [
+   "folly:goddess/fall_1"
+  ]
+ },
+ "goddess.fall_2": {
+  "sounds": [
+   "folly:goddess/fall_2"
+  ]
+ },
+ "goddess.fall_3": {
+  "sounds": [
+   "folly:goddess/fall_3"
+  ]
+ },
+ "goddess.fall_4": {
+  "sounds": [
+   "folly:goddess/fall_4"
+  ]
+ },
+ "goddess.creeper_0": {
+  "sounds": [
+   "folly:goddess/creeper_0"
+  ]
+ },
+ "goddess.creeper_1": {
+  "sounds": [
+   "folly:goddess/creeper_1"
+  ]
+ },
+ "goddess.creeper_2": {
+  "sounds": [
+   "folly:goddess/creeper_2"
+  ]
+ },
+ "goddess.creeper_3": {
+  "sounds": [
+   "folly:goddess/creeper_3"
+  ]
+ },
+ "goddess.creeper_4": {
+  "sounds": [
+   "folly:goddess/creeper_4"
+  ]
+ },
+ "goddess.blast_0": {
+  "sounds": [
+   "folly:goddess/blast_0"
+  ]
+ },
+ "goddess.blast_1": {
+  "sounds": [
+   "folly:goddess/blast_1"
+  ]
+ },
+ "goddess.blast_2": {
+  "sounds": [
+   "folly:goddess/blast_2"
+  ]
+ },
+ "goddess.blast_3": {
+  "sounds": [
+   "folly:goddess/blast_3"
+  ]
+ },
+ "goddess.own_0": {
+  "sounds": [
+   "folly:goddess/own_0"
+  ]
+ },
+ "goddess.own_1": {
+  "sounds": [
+   "folly:goddess/own_1"
+  ]
+ },
+ "goddess.own_2": {
+  "sounds": [
+   "folly:goddess/own_2"
+  ]
+ },
+ "goddess.own_3": {
+  "sounds": [
+   "folly:goddess/own_3"
+  ]
+ },
+ "goddess.own_4": {
+  "sounds": [
+   "folly:goddess/own_4"
+  ]
+ },
+ "goddess.tiny_0": {
+  "sounds": [
+   "folly:goddess/tiny_0"
+  ]
+ },
+ "goddess.tiny_1": {
+  "sounds": [
+   "folly:goddess/tiny_1"
+  ]
+ },
+ "goddess.tiny_2": {
+  "sounds": [
+   "folly:goddess/tiny_2"
+  ]
+ },
+ "goddess.tiny_3": {
+  "sounds": [
+   "folly:goddess/tiny_3"
+  ]
+ },
+ "goddess.tiny_4": {
+  "sounds": [
+   "folly:goddess/tiny_4"
+  ]
+ },
+ "goddess.creature_0": {
+  "sounds": [
+   "folly:goddess/creature_0"
+  ]
+ },
+ "goddess.creature_1": {
+  "sounds": [
+   "folly:goddess/creature_1"
+  ]
+ },
+ "goddess.creature_2": {
+  "sounds": [
+   "folly:goddess/creature_2"
+  ]
+ },
+ "goddess.creature_3": {
+  "sounds": [
+   "folly:goddess/creature_3"
+  ]
+ },
+ "goddess.creature_4": {
+  "sounds": [
+   "folly:goddess/creature_4"
+  ]
+ },
+ "goddess.player_0": {
+  "sounds": [
+   "folly:goddess/player_0"
+  ]
+ },
+ "goddess.player_1": {
+  "sounds": [
+   "folly:goddess/player_1"
+  ]
+ },
+ "goddess.player_2": {
+  "sounds": [
+   "folly:goddess/player_2"
+  ]
+ },
+ "goddess.player_3": {
+  "sounds": [
+   "folly:goddess/player_3"
+  ]
+ },
+ "goddess.boss_0": {
+  "sounds": [
+   "folly:goddess/boss_0"
+  ]
+ },
+ "goddess.boss_1": {
+  "sounds": [
+   "folly:goddess/boss_1"
+  ]
+ },
+ "goddess.boss_2": {
+  "sounds": [
+   "folly:goddess/boss_2"
+  ]
+ },
+ "goddess.drowned_0": {
+  "sounds": [
+   "folly:goddess/drowned_0"
+  ]
+ },
+ "goddess.drowned_1": {
+  "sounds": [
+   "folly:goddess/drowned_1"
+  ]
+ },
+ "goddess.drowned_2": {
+  "sounds": [
+   "folly:goddess/drowned_2"
+  ]
+ },
+ "goddess.drowned_3": {
+  "sounds": [
+   "folly:goddess/drowned_3"
+  ]
+ },
+ "goddess.burnt_0": {
+  "sounds": [
+   "folly:goddess/burnt_0"
+  ]
+ },
+ "goddess.burnt_1": {
+  "sounds": [
+   "folly:goddess/burnt_1"
+  ]
+ },
+ "goddess.burnt_2": {
+  "sounds": [
+   "folly:goddess/burnt_2"
+  ]
+ },
+ "goddess.burnt_3": {
+  "sounds": [
+   "folly:goddess/burnt_3"
+  ]
+ },
+ "goddess.prickly_0": {
+  "sounds": [
+   "folly:goddess/prickly_0"
+  ]
+ },
+ "goddess.prickly_1": {
+  "sounds": [
+   "folly:goddess/prickly_1"
+  ]
+ },
+ "goddess.prickly_2": {
+  "sounds": [
+   "folly:goddess/prickly_2"
+  ]
+ },
+ "goddess.prickly_3": {
+  "sounds": [
+   "folly:goddess/prickly_3"
+  ]
+ },
+ "goddess.stuck_0": {
+  "sounds": [
+   "folly:goddess/stuck_0"
+  ]
+ },
+ "goddess.stuck_1": {
+  "sounds": [
+   "folly:goddess/stuck_1"
+  ]
+ },
+ "goddess.stuck_2": {
+  "sounds": [
+   "folly:goddess/stuck_2"
+  ]
+ },
+ "goddess.hungry_0": {
+  "sounds": [
+   "folly:goddess/hungry_0"
+  ]
+ },
+ "goddess.hungry_1": {
+  "sounds": [
+   "folly:goddess/hungry_1"
+  ]
+ },
+ "goddess.hungry_2": {
+  "sounds": [
+   "folly:goddess/hungry_2"
+  ]
+ },
+ "goddess.void_0": {
+  "sounds": [
+   "folly:goddess/void_0"
+  ]
+ },
+ "goddess.void_1": {
+  "sounds": [
+   "folly:goddess/void_1"
+  ]
+ },
+ "goddess.void_2": {
+  "sounds": [
+   "folly:goddess/void_2"
+  ]
+ },
+ "goddess.other_0": {
+  "sounds": [
+   "folly:goddess/other_0"
+  ]
+ },
+ "goddess.other_1": {
+  "sounds": [
+   "folly:goddess/other_1"
+  ]
+ },
+ "goddess.other_2": {
+  "sounds": [
+   "folly:goddess/other_2"
+  ]
+ },
+ "goddess.other_3": {
+  "sounds": [
+   "folly:goddess/other_3"
+  ]
+ },
+ "goddess.again_0": {
+  "sounds": [
+   "folly:goddess/again_0"
+  ]
+ },
+ "goddess.again_1": {
+  "sounds": [
+   "folly:goddess/again_1"
+  ]
+ },
+ "goddess.rich_0": {
+  "sounds": [
+   "folly:goddess/rich_0"
+  ]
+ },
+ "goddess.ready_0": {
+  "sounds": [
+   "folly:goddess/ready_0"
+  ]
+ },
+ "goddess.chatted_0": {
+  "sounds": [
+   "folly:goddess/chatted_0"
+  ]
+ },
+ "goddess.week_0": {
+  "sounds": [
+   "folly:goddess/week_0"
+  ]
+ },
+ "goddess.opening_0": {
+  "sounds": [
+   "folly:goddess/opening_0"
+  ]
+ },
+ "goddess.opening_1": {
+  "sounds": [
+   "folly:goddess/opening_1"
+  ]
+ },
+ "goddess.opening_2": {
+  "sounds": [
+   "folly:goddess/opening_2"
+  ]
+ },
+ "goddess.nobody_0": {
+  "sounds": [
+   "folly:goddess/nobody_0"
+  ]
+ },
+ "goddess.shovel_0": {
+  "sounds": [
+   "folly:goddess/shovel_0"
+  ]
+ },
+ "goddess.shovel_1": {
+  "sounds": [
+   "folly:goddess/shovel_1"
+  ]
+ },
+ "goddess.shovel_2": {
+  "sounds": [
+   "folly:goddess/shovel_2"
+  ]
+ },
+ "goddess.closing_0": {
+  "sounds": [
+   "folly:goddess/closing_0"
+  ]
+ },
+ "goddess.closing_1": {
+  "sounds": [
+   "folly:goddess/closing_1"
+  ]
+ },
+ "goddess.loan_0": {
+  "sounds": [
+   "folly:goddess/loan_0"
+  ]
+ },
+ "goddess.loan_1": {
+  "sounds": [
+   "folly:goddess/loan_1"
+  ]
+ },
+ "goddess.lent_0": {
+  "sounds": [
+   "folly:goddess/lent_0"
+  ]
+ },
+ "goddess.lent_1": {
+  "sounds": [
+   "folly:goddess/lent_1"
+  ]
+ },
+ "goddess.paid_0": {
+  "sounds": [
+   "folly:goddess/paid_0"
+  ]
+ }
+}
